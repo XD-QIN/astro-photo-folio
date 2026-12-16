@@ -21,5 +21,11 @@
     "@fontsource/cormorant-garamond": "^5.0.0",
     "@fontsource/eb-garamond": "^5.0.0",
     "astro": "^7.5.2"
+  },
+  "overrides": {
+    "svgo": {
+      "css-select": "^7.0.0",
+      "css-what": "^8.1.0"
+    }
   }
 }
