@@ -30,8 +30,8 @@ and you have a finished site.
 
 ## 1. Quick start
 
-**Requirements:** Node **≥ 22.12** (required by Astro 7; this repo's `.nvmrc`
-pins major `22`).
+**Requirements:** Node **≥ 22.23.4** (required by Astro 7.5; this repo's `.nvmrc`
+pins major `22`, so use a current 22.x release).
 
 ```bash
 # Use this repo as a GitHub template (green "Use this template" button), or clone:

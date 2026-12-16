@@ -15,11 +15,17 @@
     "gen:placeholders": "node scripts/generate-placeholders.mjs"
   },
   "dependencies": {
-    "@astrojs/markdown-remark": "^7.3.2",
-    "@astrojs/mdx": "^8.0.3",
-    "@astrojs/sitemap": "^3.7.4",
+    "@astrojs/markdown-remark": "^7.4.0",
+    "@astrojs/mdx": "^8.2.0",
+    "@astrojs/sitemap": "^3.7.8",
     "@fontsource/cormorant-garamond": "^5.0.0",
     "@fontsource/eb-garamond": "^5.0.0",
-    "astro": "^7.3.6"
+    "astro": "^7.5.2"
+  },
+  "overrides": {
+    "svgo": {
+      "css-select": "^7.0.0",
+      "css-what": "^8.1.0"
+    }
   }
 }
